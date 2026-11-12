@@ -64,6 +64,12 @@ toolApplyScenSpecEnInt <- function(enInt, scenParEnergyIntensity, allEqYear, hel
     stop("Error in application of allEqYear. Please check toolApplyScenSpecEnInt()")
     }
 
+  # The cumulated efficiency factors must not turn non-zero energy intensities into zero
+  # (occurs e.g. if startYear in scenParEnergyIntensity is later than 2021, as the annualFactor before startFade is zero)
+  if (nrow(enIntNew[period >= startFade & period <= endFade & factor == 0 & value != 0]) > 0) {
+    stop("Application of scenParEnergyIntensity introduces energy intensities of zero. Please check toolApplyScenSpecEnInt()")
+  }
+
   enIntNew[period >= startFade & period <= endFade, value := value * factor,
            by = c("region", "univocalName", "technology")][, c("factor", "startYear", "startFade", "endYear", "endFade", "annualImprovementRate", "annualFactor", "startYearCat") := NULL]
   # Remove yearly resolution for vehicle types that do not feature fleet tracking and extrapolate the timeSteps after the fadeout year to be constant
