@@ -7,9 +7,9 @@ Moped;NA;NA;NA
 Motorcycle (>250cc);NA;NA;NA
 Rickshaw;NA;NA;NA
 Mini Car;NA;NA;|Small
-Subcompact Car;NA;NA;|Small
-Compact Car;NA;NA;|Medium
-Midsize Car;NA;NA;|Medium
+Small Car;NA;NA;|Small
+Lower Medium Car;NA;NA;|Medium
+Upper Medium Car;NA;NA;|Medium
 Large Car and SUV;NA;NA;|Large
 Large Car;NA;NA;|Large
 Van;NA;NA;|Large

@@ -14,6 +14,11 @@ edgeTransport and accompanying packages use versioning reflecting MAJOR.MINOR.PA
 
 ### changed
 
+- **LDV 4W class names** renamed to a size ladder: Small Car (was Subcompact Car), Lower Medium Car (was Compact Car),
+  Upper Medium Car (was Midsize Car). Mini Car, Large Car, Large Car and SUV and Van are unchanged. Pure renaming without
+  effect on results; reported variables change accordingly, e.g. `ES|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car`
+  (`edgeTransport`, `mrtransport`, `reporttransport`)
+
 ### added
 
 - **CHANGELOG.md** [edgeTransport #414](https://github.com/pik-piam/edgeTransport/pull/414)

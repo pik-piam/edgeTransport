@@ -13,7 +13,7 @@ getFilterEntriesUnivocalName(categories, decisionTree)
 }
 \value{
 list of categories and their associated univocalNames e.g. trn_pass as list entry
-         containing a vector c("Compact Car", "HSR", ..)
+         containing a vector c("Lower Medium Car", "HSR", ..)
 }
 \description{
 List associated univocalNames for any entry of the decision tree
