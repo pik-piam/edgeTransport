@@ -19,8 +19,6 @@ HSR;HSR_tmp_vehicletype;Rail
 Lower Medium Car;Lower Medium Car;LDV|4W
 Mini Car;Mini Car;LDV|4W
 Small Car;Small Car;LDV|4W
-Large Car and SUV;Large Car and SUV;LDV|4W
-Large Car;Large Car;LDV|4W
 Light Truck and SUV;Light Truck and SUV;LDV|4W
+Large Car;Large Car;LDV|4W
 Upper Medium Car;Upper Medium Car;LDV|4W
-Van;Van;LDV|4W

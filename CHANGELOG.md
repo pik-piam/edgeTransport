@@ -18,6 +18,27 @@ edgeTransport and accompanying packages use versioning reflecting MAJOR.MINOR.PA
   Upper Medium Car (was Midsize Car). Mini Car, Large Car, Large Car and SUV and Van are unchanged. Pure renaming without
   effect on results; reported variables change accordingly, e.g. `ES|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car`
   (`edgeTransport`, `mrtransport`, `reporttransport`)
+- **LDV 4W class structure**: the body-type class Light Truck and SUV (UCD Light Truck and SUV, Multipurpose Vehicle
+  and Van) is separated from the size tiers; the classes Large Car and SUV and Van are removed. The size tier Large Car
+  now also carries the UCD top tier Large Car and SUV of CHA, JPN, LAM, MEA, REF and Europe and TRACCS Executive (name
+  unchanged, content widened). GCAM Multipurpose Vehicle maps only to Light Truck and SUV (was counted twice). Reported
+  variables change accordingly, e.g. `ES|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV`; the reporting
+  aggregates Small, Medium and Large are unchanged in content (`edgeTransport`, `mrtransport`, `reporttransport`)
+- **LDV 4W class presence** per country in `mapCountrySpecificVehicleTypes.csv` regenerated from the sources: UCD class
+  set of the UCD region with GCAM data in the country, TRACCS segments in TRACCS countries, GCAM demand of absent
+  classes assigned to the nearest present class, classes below 2.5 % of the regional LDV 4W demand in 2010 removed from
+  the non-TRACCS countries (proposal rule `mrtransport::toolVehicleClassPresence`; the csv stays the declared
+  country-specific decision tree and the reference of the input data checks). Removes artefact classes (Mini Car and
+  Van in European countries without TRACCS data, Van in LAM, OAS, SSA, Upper Medium Car in OAS, Mini Car in REF)
+  (`edgeTransport`, `mrtransport`)
+- **Missing LDV 4W class parameters** (CAPEX, non-fuel OPEX) are filled with the values of the nearest class
+  (`mrtransport::toolFillLDV4WclassGaps`) (`mrtransport`)
+- **Baseline preference trends** (2020 to 2150, levels VS3 to S1S) re-anchored on the 2010 calibration with the new
+  class structure: new value = new calibrated 2010 preference times the trend (file value / old calibrated 2010 value);
+  for the LDV 4W classes the demand-weighted trend of the old classes forming the new class. LDV 4W classes whose 2020
+  file value is below 10 % of the calibrated 2010 preference (relative to the other classes of the region) keep the
+  calibrated 2010 preference times the median file to calibration ratio of the region, constant 2020 to 2150 (Light
+  Truck and SUV in SSA and OAS) (`edgeTransport`)
 
 ### added
 

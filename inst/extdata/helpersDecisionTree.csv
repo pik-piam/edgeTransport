@@ -22,10 +22,10 @@ trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Small Car;BEV;Smal
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Small Car;FCEV;Small Car
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Small Car;Liquids;Small Car
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Small Car;Gases;Small Car
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Large Car and SUV;BEV;Large Car and SUV
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Large Car and SUV;FCEV;Large Car and SUV
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Large Car and SUV;Liquids;Large Car and SUV
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Large Car and SUV;Gases;Large Car and SUV
+trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Light Truck and SUV;BEV;Light Truck and SUV
+trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Light Truck and SUV;FCEV;Light Truck and SUV
+trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Light Truck and SUV;Liquids;Light Truck and SUV
+trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Light Truck and SUV;Gases;Light Truck and SUV
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Large Car;BEV;Large Car
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Large Car;FCEV;Large Car
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Large Car;Liquids;Large Car
@@ -34,10 +34,6 @@ trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Upper Medium Car;B
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Upper Medium Car;FCEV;Upper Medium Car
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Upper Medium Car;Liquids;Upper Medium Car
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Upper Medium Car;Gases;Upper Medium Car
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Van;BEV;Van
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Van;FCEV;Van
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Van;Liquids;Van
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Van;Gases;Van
 trn_pass;trn_pass_road;Bus;Bus_tmp_subsectorL3;Bus_tmp_vehicletype;Liquids;Bus
 trn_pass;trn_pass_road;Bus;Bus_tmp_subsectorL3;Bus_tmp_vehicletype;Gases;Bus
 trn_pass;HSR;HSR_tmp_subsectorL2;HSR_tmp_subsectorL3;HSR_tmp_vehicletype;Electric;HSR
@@ -48,10 +44,9 @@ trn_pass;Cycle;Cycle_tmp_subsectorL2;Cycle_tmp_subsectorL3;Cycle_tmp_vehicletype
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Lower Medium Car;Hybrid electric;Lower Medium Car
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Mini Car;Hybrid electric;Mini Car
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Small Car;Hybrid electric;Small Car
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Large Car and SUV;Hybrid electric;Large Car and SUV
+trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Light Truck and SUV;Hybrid electric;Light Truck and SUV
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Large Car;Hybrid electric;Large Car
 trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Upper Medium Car;Hybrid electric;Upper Medium Car
-trn_pass;trn_pass_road;trn_pass_road_LDV;trn_pass_road_LDV_4W;Van;Hybrid electric;Van
 trn_pass;trn_pass_road;Bus;Bus_tmp_subsectorL3;Bus_tmp_vehicletype;BEV;Bus
 trn_pass;trn_pass_road;Bus;Bus_tmp_subsectorL3;Bus_tmp_vehicletype;FCEV;Bus
 trn_freight;trn_freight_road;trn_freight_road_tmp_subsectorL2;trn_freight_road_tmp_subsectorL3;Truck (0-3_5t);Liquids;Truck (0-3_5t)
