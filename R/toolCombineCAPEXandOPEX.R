@@ -29,7 +29,7 @@ toolCombineCAPEXandOPEX <- function(CAPEXtrackedFleet,
 
 
   # bind variables locally to prevent NSE notes in R CMD CHECK
-  period <- value <- variable <- . <- unit <- univocalName <- technology <- NULL
+  period <- value <- unit <- univocalName <- technology <- NULL
 
   # Apply very random subsidy phase out from the old EDGE-T version -> Remove after reproduktion of old values
   subsidies[, value := ifelse(period >= 2020 & period <= 2030,
@@ -39,10 +39,8 @@ toolCombineCAPEXandOPEX <- function(CAPEXtrackedFleet,
   # Tracked fleet (LDV 4W, Trucks, Busses)
   # Annualize and discount CAPEX to convert to US$/veh yr
   # Include subsidies on LDV 4 Wheelers
+  # CAPEX and subsidies are kept as separate rows (summed up in reporting)
   upfrontCAPEXtrackedFleet <- rbind(CAPEXtrackedFleet, subsidies) # in US$/veh
-  cols <- names(upfrontCAPEXtrackedFleet)
-  cols <- cols[!cols %in% c("value", "variable")]
-  upfrontCAPEXtrackedFleet[, .(value = sum(value)), by = cols][, variable := "Upfront capital costs sales"]
   annualizedCapexTrackedFleet <- merge(upfrontCAPEXtrackedFleet, annuity, by = "univocalName", allow.cartesian = TRUE)
   annualizedCapexTrackedFleet[, value := value * annuity][, unit := gsub("veh", "veh yr", unit)][, annuity := NULL]
   # Combine with non Fuel OPEX
