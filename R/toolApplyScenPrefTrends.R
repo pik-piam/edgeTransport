@@ -49,11 +49,14 @@ toolApplyScenPrefTrends <- function(baselinePrefTrends, scenParPrefTrends, GDPpc
     PrefTrends <- merge(baselinePrefTrends, mitigationFactors[startYearCat == "full"], by = c("region", "level", "subsectorL1", "subsectorL2", "subsectorL3", "vehicleType", "technology"), all.x = TRUE, allow.cartesian = TRUE)
   }
   generalTransportPolicyOnset <- 2020
+  # Mitigation factors are only applied after the policy onset. If they are restricted to years before
+  # (e.g. switch to a scenario without mitigation factors with allEqYear = 2020), the baseline stays unchanged
+  isMitigationApplied <- nrow(PrefTrends[period > generalTransportPolicyOnset & !is.na(target)]) > 0
   PrefTrends[period > generalTransportPolicyOnset & !is.na(target), value := value * applyLogisticTrend(period, target, symmyr, speed)][, c("target", "symmyr", "speed") := NULL]
 
   check <- merge(checkMitigation, PrefTrends, by = intersect(names(checkMitigation), names(PrefTrends)), all = TRUE)
   check[, diff := abs(value - old)]
-  if (max(check$diff) < 0.001) stop("Mitigation preference factors have not been applied correctly. Please check toolApplyScenPrefTrends()")
+  if (isMitigationApplied && max(check$diff) < 0.001) stop("Mitigation preference factors have not been applied correctly. Please check toolApplyScenPrefTrends()")
 
   PrefTrends[, variable := paste0("Preference|", level)][, unit := "-"]
   # order

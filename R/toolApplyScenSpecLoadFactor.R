@@ -27,10 +27,10 @@ toolApplyScenSpecLoadFactor <- function(loadFactor, scenParLoadFactor, allEqYear
   loadFactor[
     univocalName %in% helpers$filterEntries$trn_pass_road_LDV_4W &
       period > max(2020, allEqYear) &
-      period <= targetYear,
+      period < targetYear,
     value := value * (1 + percentChange * (period - 2021) / (targetYear - 2021))]
 
-  # constant application of percentage factor after targetYear
+  # constant application of percentage factor starting from targetYear
   loadFactor[
     univocalName %in% helpers$filterEntries$trn_pass_road_LDV_4W &
       period > max(2020, allEqYear) &
