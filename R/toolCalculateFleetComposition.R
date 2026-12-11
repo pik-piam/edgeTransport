@@ -142,7 +142,7 @@ toolCalculateFleetComposition <- function(ESdemandFVsalesLevel,
   fleetESdemand[, contribConstrYear := contribConstrYear * share][, share := NULL]
 
   fleetESdemand[, test := sum(contribConstrYear) - totalESdemand, by = c("region", "period", "subsectorL3")]
-  if (max(fleetESdemand$test) > 10^-5) {
+  if (max(abs(fleetESdemand$test)) > 10^-5) {
 stop("The energy service demand of the different construction years does not add up to the total
                                           energy service demand. Please check the fleet calculation in toolCalculateFleetComposition()")
 }
