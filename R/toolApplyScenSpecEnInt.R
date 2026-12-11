@@ -64,8 +64,7 @@ toolApplyScenSpecEnInt <- function(enInt, scenParEnergyIntensity, allEqYear, hel
     stop("Error in application of allEqYear. Please check toolApplyScenSpecEnInt()")
     }
 
-  # The cumulated efficiency factors must not turn non-zero energy intensities into zero
-  # (occurs e.g. if startYear in scenParEnergyIntensity is later than 2021, as the annualFactor before startFade is zero)
+  # The cumulated efficiency factors must keep non-zero factors >0
   if (nrow(enIntNew[period >= startFade & period <= endFade & factor == 0 & value != 0]) > 0) {
     stop("Application of scenParEnergyIntensity introduces energy intensities of zero. Please check toolApplyScenSpecEnInt()")
   }
