@@ -48,7 +48,7 @@ toolDemandRegression <- function(historicalESdemand, GDPperCapitaPPP, POP, genPa
   scenSpecRegionalIncomeElasticities <- rbindlist(lapply(categories, approxElasticities,
                                                          scenParDemRegression[startYearCat == "origin"], GDPperCapitaPPP[period > 2020]))
   # apply change of SSPscen with startyear
-  if ("final" %in% unique(scenParRegionalDemRegression$startYearCat)) {
+  if ("final" %in% unique(scenParDemRegression$startYearCat)) {
     scenSpecRegionalIncomeElasticitiesF <- rbindlist(lapply(categories, approxElasticities,
                                                             scenParDemRegression[startYearCat == "final"], GDPperCapitaPPP[period > allEqYear]))
     scenSpecRegionalIncomeElasticities <- rbind(scenSpecRegionalIncomeElasticities[period <= allEqYear], scenSpecRegionalIncomeElasticitiesF)
