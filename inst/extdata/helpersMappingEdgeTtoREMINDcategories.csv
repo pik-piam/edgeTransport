@@ -10,18 +10,18 @@ Motorcycle (>250cc);BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
 Motorcycle (>250cc);Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
 Rickshaw;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
 Rickshaw;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
-Compact Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
-Compact Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
-Compact Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
-Compact Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
+Lower Medium Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
+Lower Medium Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
+Lower Medium Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
+Lower Medium Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
 Mini Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
 Mini Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
 Mini Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
 Mini Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
-Subcompact Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
-Subcompact Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
-Subcompact Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
-Subcompact Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
+Small Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
+Small Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
+Small Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
+Small Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
 Large Car and SUV;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
 Large Car and SUV;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
 Large Car and SUV;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
@@ -30,10 +30,10 @@ Large Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
 Large Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
 Large Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
 Large Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
-Midsize Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
-Midsize Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
-Midsize Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
-Midsize Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
+Upper Medium Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
+Upper Medium Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
+Upper Medium Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
+Upper Medium Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
 Van;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
 Van;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
 Van;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm

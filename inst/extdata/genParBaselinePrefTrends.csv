@@ -6657,174 +6657,174 @@ SSP5;REF;Liquids;Truck (7_5t);trn_freight_road_tmp_subsectorL3;trn_freight_road_
 SSP5;SSA;Liquids;Truck (7_5t);trn_freight_road_tmp_subsectorL3;trn_freight_road_tmp_subsectorL2;trn_freight_road;trn_freight;FV;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
 SSP5;UKI;Liquids;Truck (7_5t);trn_freight_road_tmp_subsectorL3;trn_freight_road_tmp_subsectorL2;trn_freight_road;trn_freight;FV;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
 SSP5;USA;Liquids;Truck (7_5t);trn_freight_road_tmp_subsectorL3;trn_freight_road_tmp_subsectorL2;trn_freight_road;trn_freight;FV;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;CAZ;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;2.58E-01;3.23E-01;3.87E-01;3.87E-01;3.87E-01
-SDP;CHA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;DEU;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01
-SDP;ECE;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01
-SDP;ECS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01
-SDP;ENC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;7.91E-01;8.95E-01;1.00E+00;1.00E+00;1.00E+00
-SDP;ESC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
-SDP;ESW;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;EWN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;8.63E-01;8.76E-01;8.88E-01;8.88E-01;8.88E-01
-SDP;FRA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01
-SDP;IND;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;JPN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;3.32E-01;4.15E-01;4.99E-01;4.99E-01;4.99E-01
-SDP;LAM;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;MEA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;9.46E-01;9.73E-01;1.00E+00;1.00E+00;1.00E+00
-SDP;NEN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;9.25E-01;9.62E-01;1.00E+00;1.00E+00;1.00E+00
-SDP;NES;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;OAS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;5.62E-03;9.14E-03;1.26E-02;1.69E-02;1.69E-02
-SDP;REF;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;8.35E-01;9.18E-01;1.00E+00;1.00E+00;1.00E+00
-SDP;SSA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;UKI;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01
-SDP;USA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;7.57E-01;8.78E-01;1.00E+00;1.00E+00;1.00E+00
-SDP_EI;CAZ;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
-SDP_EI;CHA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;7.23E-01;6.90E-01;6.57E-01;5.56E-01;5.56E-01
-SDP_EI;DEU;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;5.25E-01;4.99E-01;4.72E-01;4.72E-01;4.72E-01
-SDP_EI;ECE;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;4.71E-01;4.65E-01;4.60E-01;4.31E-01;4.31E-01
-SDP_EI;ECS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.00E-01;5.00E-01;5.00E-01;4.55E-01;4.55E-01
-SDP_EI;ENC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;3.96E-01;3.96E-01;3.96E-01;3.56E-01;3.56E-01
-SDP_EI;ESC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
-SDP_EI;ESW;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01
-SDP_EI;EWN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;4.32E-01;4.10E-01;3.89E-01;3.89E-01;3.89E-01
-SDP_EI;FRA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01
-SDP_EI;IND;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_EI;JPN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01
-SDP_EI;LAM;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_EI;MEA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;4.73E-01;4.53E-01;4.34E-01;3.94E-01;3.94E-01
-SDP_EI;NEN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01
-SDP_EI;NES;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;5.76E-01;5.95E-01;6.14E-01;6.14E-01;6.14E-01
-SDP_EI;OAS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;2.81E-03;3.51E-03;4.22E-03;5.62E-03;5.62E-03
-SDP_EI;REF;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;4.18E-01;4.18E-01;4.18E-01;3.82E-01;3.82E-01
-SDP_EI;SSA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_EI;UKI;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;5.40E-01;5.13E-01;4.86E-01;4.86E-01;4.86E-01
-SDP_EI;USA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01
-SDP_MC;CAZ;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;3.87E-01;3.87E-01;3.87E-01;3.87E-01;3.87E-01
-SDP_MC;CHA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;DEU;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01
-SDP_MC;ECE;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01
-SDP_MC;ECS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01
-SDP_MC;ENC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;ESC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
-SDP_MC;ESW;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;EWN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;8.87E-01;8.88E-01;8.88E-01;8.88E-01;8.88E-01
-SDP_MC;FRA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01
-SDP_MC;IND;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;JPN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;4.99E-01;4.99E-01;4.99E-01;4.99E-01;4.99E-01
-SDP_MC;LAM;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;MEA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;NEN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;NES;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;OAS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;8.43E-03;1.05E-02;1.26E-02;1.69E-02;1.69E-02
-SDP_MC;REF;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;SSA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;UKI;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01
-SDP_MC;USA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;CAZ;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;3.87E-01;3.87E-01;3.87E-01;3.87E-01;3.87E-01
-SDP_RC;CHA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;DEU;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01
-SDP_RC;ECE;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01
-SDP_RC;ECS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01
-SDP_RC;ENC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;ESC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
-SDP_RC;ESW;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;EWN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;8.87E-01;8.88E-01;8.88E-01;8.88E-01;8.88E-01
-SDP_RC;FRA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01
-SDP_RC;IND;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;JPN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;4.99E-01;4.99E-01;4.99E-01;4.99E-01;4.99E-01
-SDP_RC;LAM;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;MEA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;NEN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;NES;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;OAS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;8.43E-03;1.05E-02;1.26E-02;1.69E-02;1.69E-02
-SDP_RC;REF;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;SSA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;UKI;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01
-SDP_RC;USA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP1;CAZ;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.94E-01;2.58E-01;3.87E-01;3.87E-01
-SSP1;CHA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;7.23E-01;8.62E-01;1.00E+00;1.00E+00;1.00E+00
-SSP1;DEU;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;5.25E-01;7.35E-01;9.45E-01;9.84E-01;9.84E-01
-SSP1;ECE;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;4.71E-01;6.04E-01;7.37E-01;7.37E-01;7.37E-01
-SSP1;ECS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.00E-01;5.06E-01;5.12E-01;5.12E-01;5.12E-01
-SSP1;ENC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;3.96E-01;5.93E-01;7.91E-01;1.00E+00;1.00E+00
-SSP1;ESC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
-SSP1;ESW;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;5.73E-01;7.86E-01;1.00E+00;1.00E+00;1.00E+00
-SSP1;EWN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;4.32E-01;6.04E-01;7.77E-01;8.88E-01;8.88E-01
-SSP1;FRA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;6.35E-01;7.13E-01;7.91E-01;7.91E-01;7.91E-01
-SSP1;IND;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP1;JPN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;1.66E-01;2.49E-01;3.32E-01;4.99E-01;4.99E-01
-SSP1;LAM;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP1;MEA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;4.73E-01;6.70E-01;8.67E-01;1.00E+00;1.00E+00
-SSP1;NEN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;4.62E-01;6.94E-01;9.25E-01;1.00E+00;1.00E+00
-SSP1;NES;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;5.76E-01;7.88E-01;1.00E+00;1.00E+00;1.00E+00
-SSP1;OAS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;2.81E-03;5.62E-03;8.43E-03;1.69E-02;1.69E-02
-SSP1;REF;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;4.18E-01;6.26E-01;8.35E-01;1.00E+00;1.00E+00
-SSP1;SSA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP1;UKI;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;5.40E-01;7.45E-01;9.50E-01;9.50E-01;9.50E-01
-SSP1;USA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;3.78E-01;5.68E-01;7.57E-01;1.00E+00;1.00E+00
-SSP2;CAZ;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
-SSP2;CHA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;7.23E-01;6.90E-01;6.57E-01;5.56E-01;5.56E-01
-SSP2;DEU;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;5.25E-01;4.99E-01;4.72E-01;4.72E-01;4.72E-01
-SSP2;ECE;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;4.71E-01;4.65E-01;4.60E-01;4.31E-01;4.31E-01
-SSP2;ECS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.00E-01;5.00E-01;5.00E-01;4.55E-01;4.55E-01
-SSP2;ENC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;3.96E-01;3.96E-01;3.96E-01;3.56E-01;3.56E-01
-SSP2;ESC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
-SSP2;ESW;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01
-SSP2;EWN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;4.32E-01;4.10E-01;3.89E-01;3.89E-01;3.89E-01
-SSP2;FRA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01
-SSP2;IND;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP2;JPN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01
-SSP2;LAM;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP2;MEA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;4.73E-01;4.53E-01;4.34E-01;3.94E-01;3.94E-01
-SSP2;NEN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01
-SSP2;NES;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;5.76E-01;5.95E-01;6.14E-01;6.14E-01;6.14E-01
-SSP2;OAS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;2.81E-03;3.51E-03;4.22E-03;5.62E-03;5.62E-03
-SSP2;REF;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;4.18E-01;4.18E-01;4.18E-01;3.82E-01;3.82E-01
-SSP2;SSA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP2;UKI;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;5.40E-01;5.13E-01;4.86E-01;4.86E-01;4.86E-01
-SSP2;USA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01
-SSP3;CAZ;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
-SSP3;CHA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;7.23E-01;6.90E-01;6.57E-01;5.56E-01;5.56E-01
-SSP3;DEU;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;5.25E-01;4.99E-01;4.72E-01;4.72E-01;4.72E-01
-SSP3;ECE;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;4.71E-01;4.65E-01;4.60E-01;4.31E-01;4.31E-01
-SSP3;ECS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.00E-01;5.00E-01;5.00E-01;4.55E-01;4.55E-01
-SSP3;ENC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;3.96E-01;3.96E-01;3.96E-01;3.56E-01;3.56E-01
-SSP3;ESC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
-SSP3;ESW;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01
-SSP3;EWN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;4.32E-01;4.10E-01;3.89E-01;3.89E-01;3.89E-01
-SSP3;FRA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01
-SSP3;IND;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP3;JPN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01
-SSP3;LAM;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP3;MEA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;4.73E-01;4.53E-01;4.34E-01;3.94E-01;3.94E-01
-SSP3;NEN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01
-SSP3;NES;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;5.76E-01;5.95E-01;6.14E-01;6.14E-01;6.14E-01
-SSP3;OAS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;2.81E-03;3.51E-03;4.22E-03;5.62E-03;5.62E-03
-SSP3;REF;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;4.18E-01;4.18E-01;4.18E-01;3.82E-01;3.82E-01
-SSP3;SSA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP3;UKI;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;5.40E-01;5.13E-01;4.86E-01;4.86E-01;4.86E-01
-SSP3;USA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01
-SSP5;CAZ;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;7.17E-02;7.17E-02;7.17E-02;7.59E-02;7.59E-02
-SSP5;CHA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;4.02E-01;3.84E-01;3.65E-01;3.27E-01;3.27E-01
-SSP5;DEU;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;2.92E-01;2.77E-01;2.62E-01;2.78E-01;2.78E-01
-SSP5;ECE;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;2.61E-01;2.59E-01;2.56E-01;2.54E-01;2.54E-01
-SSP5;ECS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;2.78E-01;2.78E-01;2.78E-01;2.68E-01;2.68E-01
-SSP5;ENC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;2.20E-01;2.20E-01;2.20E-01;2.09E-01;2.09E-01
-SSP5;ESC;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;2.79E-01;2.65E-01;2.51E-01;2.66E-01;2.66E-01
-SSP5;ESW;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;3.18E-01;3.18E-01;3.18E-01;3.37E-01;3.37E-01
-SSP5;EWN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;2.40E-01;2.28E-01;2.16E-01;2.29E-01;2.29E-01
-SSP5;FRA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;3.53E-01;3.53E-01;3.53E-01;3.74E-01;3.74E-01
-SSP5;IND;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP5;JPN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;9.23E-02;9.23E-02;9.23E-02;9.78E-02;9.78E-02
-SSP5;LAM;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP5;MEA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;2.63E-01;2.52E-01;2.41E-01;2.32E-01;2.32E-01
-SSP5;NEN;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;2.57E-01;2.57E-01;2.57E-01;2.72E-01;2.72E-01
-SSP5;NES;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;3.20E-01;3.31E-01;3.41E-01;3.61E-01;3.61E-01
-SSP5;OAS;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;1.56E-03;1.95E-03;2.34E-03;3.31E-03;3.31E-03
-SSP5;REF;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;2.32E-01;2.32E-01;2.32E-01;2.25E-01;2.25E-01
-SSP5;SSA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP5;UKI;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;3.00E-01;2.85E-01;2.70E-01;2.86E-01;2.86E-01
-SSP5;USA;;Compact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;2.10E-01;2.10E-01;2.10E-01;2.23E-01;2.23E-01
+SDP;CAZ;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;2.58E-01;3.23E-01;3.87E-01;3.87E-01;3.87E-01
+SDP;CHA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;DEU;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01
+SDP;ECE;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01
+SDP;ECS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01
+SDP;ENC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;7.91E-01;8.95E-01;1.00E+00;1.00E+00;1.00E+00
+SDP;ESC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
+SDP;ESW;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;EWN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;8.63E-01;8.76E-01;8.88E-01;8.88E-01;8.88E-01
+SDP;FRA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01
+SDP;IND;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;JPN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;3.32E-01;4.15E-01;4.99E-01;4.99E-01;4.99E-01
+SDP;LAM;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;MEA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;9.46E-01;9.73E-01;1.00E+00;1.00E+00;1.00E+00
+SDP;NEN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;9.25E-01;9.62E-01;1.00E+00;1.00E+00;1.00E+00
+SDP;NES;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;OAS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;5.62E-03;9.14E-03;1.26E-02;1.69E-02;1.69E-02
+SDP;REF;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;8.35E-01;9.18E-01;1.00E+00;1.00E+00;1.00E+00
+SDP;SSA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;UKI;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01
+SDP;USA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;7.57E-01;8.78E-01;1.00E+00;1.00E+00;1.00E+00
+SDP_EI;CAZ;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
+SDP_EI;CHA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;7.23E-01;6.90E-01;6.57E-01;5.56E-01;5.56E-01
+SDP_EI;DEU;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;5.25E-01;4.99E-01;4.72E-01;4.72E-01;4.72E-01
+SDP_EI;ECE;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;4.71E-01;4.65E-01;4.60E-01;4.31E-01;4.31E-01
+SDP_EI;ECS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.00E-01;5.00E-01;5.00E-01;4.55E-01;4.55E-01
+SDP_EI;ENC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;3.96E-01;3.96E-01;3.96E-01;3.56E-01;3.56E-01
+SDP_EI;ESC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
+SDP_EI;ESW;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01
+SDP_EI;EWN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;4.32E-01;4.10E-01;3.89E-01;3.89E-01;3.89E-01
+SDP_EI;FRA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01
+SDP_EI;IND;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_EI;JPN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01
+SDP_EI;LAM;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_EI;MEA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;4.73E-01;4.53E-01;4.34E-01;3.94E-01;3.94E-01
+SDP_EI;NEN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01
+SDP_EI;NES;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;5.76E-01;5.95E-01;6.14E-01;6.14E-01;6.14E-01
+SDP_EI;OAS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;2.81E-03;3.51E-03;4.22E-03;5.62E-03;5.62E-03
+SDP_EI;REF;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;4.18E-01;4.18E-01;4.18E-01;3.82E-01;3.82E-01
+SDP_EI;SSA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_EI;UKI;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;5.40E-01;5.13E-01;4.86E-01;4.86E-01;4.86E-01
+SDP_EI;USA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01
+SDP_MC;CAZ;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;3.87E-01;3.87E-01;3.87E-01;3.87E-01;3.87E-01
+SDP_MC;CHA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;DEU;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01
+SDP_MC;ECE;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01
+SDP_MC;ECS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01
+SDP_MC;ENC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;ESC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
+SDP_MC;ESW;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;EWN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;8.87E-01;8.88E-01;8.88E-01;8.88E-01;8.88E-01
+SDP_MC;FRA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01
+SDP_MC;IND;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;JPN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;4.99E-01;4.99E-01;4.99E-01;4.99E-01;4.99E-01
+SDP_MC;LAM;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;MEA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;NEN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;NES;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;OAS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;8.43E-03;1.05E-02;1.26E-02;1.69E-02;1.69E-02
+SDP_MC;REF;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;SSA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;UKI;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01
+SDP_MC;USA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;CAZ;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;3.87E-01;3.87E-01;3.87E-01;3.87E-01;3.87E-01
+SDP_RC;CHA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;DEU;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01;9.84E-01
+SDP_RC;ECE;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01;7.37E-01
+SDP_RC;ECS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01;5.12E-01
+SDP_RC;ENC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;ESC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
+SDP_RC;ESW;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;EWN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;8.87E-01;8.88E-01;8.88E-01;8.88E-01;8.88E-01
+SDP_RC;FRA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01;7.91E-01
+SDP_RC;IND;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;JPN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;4.99E-01;4.99E-01;4.99E-01;4.99E-01;4.99E-01
+SDP_RC;LAM;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;MEA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;NEN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;NES;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;OAS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;8.43E-03;1.05E-02;1.26E-02;1.69E-02;1.69E-02
+SDP_RC;REF;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;SSA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;UKI;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01;9.50E-01
+SDP_RC;USA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP1;CAZ;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.94E-01;2.58E-01;3.87E-01;3.87E-01
+SSP1;CHA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;7.23E-01;8.62E-01;1.00E+00;1.00E+00;1.00E+00
+SSP1;DEU;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;5.25E-01;7.35E-01;9.45E-01;9.84E-01;9.84E-01
+SSP1;ECE;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;4.71E-01;6.04E-01;7.37E-01;7.37E-01;7.37E-01
+SSP1;ECS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.00E-01;5.06E-01;5.12E-01;5.12E-01;5.12E-01
+SSP1;ENC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;3.96E-01;5.93E-01;7.91E-01;1.00E+00;1.00E+00
+SSP1;ESC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
+SSP1;ESW;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;5.73E-01;7.86E-01;1.00E+00;1.00E+00;1.00E+00
+SSP1;EWN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;4.32E-01;6.04E-01;7.77E-01;8.88E-01;8.88E-01
+SSP1;FRA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;6.35E-01;7.13E-01;7.91E-01;7.91E-01;7.91E-01
+SSP1;IND;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP1;JPN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;1.66E-01;2.49E-01;3.32E-01;4.99E-01;4.99E-01
+SSP1;LAM;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP1;MEA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;4.73E-01;6.70E-01;8.67E-01;1.00E+00;1.00E+00
+SSP1;NEN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;4.62E-01;6.94E-01;9.25E-01;1.00E+00;1.00E+00
+SSP1;NES;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;5.76E-01;7.88E-01;1.00E+00;1.00E+00;1.00E+00
+SSP1;OAS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;2.81E-03;5.62E-03;8.43E-03;1.69E-02;1.69E-02
+SSP1;REF;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;4.18E-01;6.26E-01;8.35E-01;1.00E+00;1.00E+00
+SSP1;SSA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP1;UKI;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;5.40E-01;7.45E-01;9.50E-01;9.50E-01;9.50E-01
+SSP1;USA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;3.78E-01;5.68E-01;7.57E-01;1.00E+00;1.00E+00
+SSP2;CAZ;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
+SSP2;CHA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;7.23E-01;6.90E-01;6.57E-01;5.56E-01;5.56E-01
+SSP2;DEU;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;5.25E-01;4.99E-01;4.72E-01;4.72E-01;4.72E-01
+SSP2;ECE;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;4.71E-01;4.65E-01;4.60E-01;4.31E-01;4.31E-01
+SSP2;ECS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.00E-01;5.00E-01;5.00E-01;4.55E-01;4.55E-01
+SSP2;ENC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;3.96E-01;3.96E-01;3.96E-01;3.56E-01;3.56E-01
+SSP2;ESC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
+SSP2;ESW;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01
+SSP2;EWN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;4.32E-01;4.10E-01;3.89E-01;3.89E-01;3.89E-01
+SSP2;FRA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01
+SSP2;IND;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP2;JPN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01
+SSP2;LAM;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP2;MEA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;4.73E-01;4.53E-01;4.34E-01;3.94E-01;3.94E-01
+SSP2;NEN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01
+SSP2;NES;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;5.76E-01;5.95E-01;6.14E-01;6.14E-01;6.14E-01
+SSP2;OAS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;2.81E-03;3.51E-03;4.22E-03;5.62E-03;5.62E-03
+SSP2;REF;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;4.18E-01;4.18E-01;4.18E-01;3.82E-01;3.82E-01
+SSP2;SSA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP2;UKI;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;5.40E-01;5.13E-01;4.86E-01;4.86E-01;4.86E-01
+SSP2;USA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01
+SSP3;CAZ;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
+SSP3;CHA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;7.23E-01;6.90E-01;6.57E-01;5.56E-01;5.56E-01
+SSP3;DEU;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;5.25E-01;4.99E-01;4.72E-01;4.72E-01;4.72E-01
+SSP3;ECE;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;4.71E-01;4.65E-01;4.60E-01;4.31E-01;4.31E-01
+SSP3;ECS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;5.00E-01;5.00E-01;5.00E-01;4.55E-01;4.55E-01
+SSP3;ENC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;3.96E-01;3.96E-01;3.96E-01;3.56E-01;3.56E-01
+SSP3;ESC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
+SSP3;ESW;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01;5.73E-01
+SSP3;EWN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;4.32E-01;4.10E-01;3.89E-01;3.89E-01;3.89E-01
+SSP3;FRA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01;6.35E-01
+SSP3;IND;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP3;JPN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01;1.66E-01
+SSP3;LAM;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP3;MEA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;4.73E-01;4.53E-01;4.34E-01;3.94E-01;3.94E-01
+SSP3;NEN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01;4.62E-01
+SSP3;NES;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;5.76E-01;5.95E-01;6.14E-01;6.14E-01;6.14E-01
+SSP3;OAS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;2.81E-03;3.51E-03;4.22E-03;5.62E-03;5.62E-03
+SSP3;REF;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;4.18E-01;4.18E-01;4.18E-01;3.82E-01;3.82E-01
+SSP3;SSA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP3;UKI;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;5.40E-01;5.13E-01;4.86E-01;4.86E-01;4.86E-01
+SSP3;USA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01;3.78E-01
+SSP5;CAZ;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;7.17E-02;7.17E-02;7.17E-02;7.59E-02;7.59E-02
+SSP5;CHA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;4.02E-01;3.84E-01;3.65E-01;3.27E-01;3.27E-01
+SSP5;DEU;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.25E-01;2.92E-01;2.77E-01;2.62E-01;2.78E-01;2.78E-01
+SSP5;ECE;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.71E-01;2.61E-01;2.59E-01;2.56E-01;2.54E-01;2.54E-01
+SSP5;ECS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.00E-01;2.78E-01;2.78E-01;2.78E-01;2.68E-01;2.68E-01
+SSP5;ENC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.96E-01;2.20E-01;2.20E-01;2.20E-01;2.09E-01;2.09E-01
+SSP5;ESC;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.94E-01;2.79E-01;2.65E-01;2.51E-01;2.66E-01;2.66E-01
+SSP5;ESW;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.73E-01;3.18E-01;3.18E-01;3.18E-01;3.37E-01;3.37E-01
+SSP5;EWN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.32E-01;2.40E-01;2.28E-01;2.16E-01;2.29E-01;2.29E-01
+SSP5;FRA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.35E-01;3.53E-01;3.53E-01;3.53E-01;3.74E-01;3.74E-01
+SSP5;IND;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP5;JPN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.66E-01;9.23E-02;9.23E-02;9.23E-02;9.78E-02;9.78E-02
+SSP5;LAM;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP5;MEA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.26E-01;2.63E-01;2.52E-01;2.41E-01;2.32E-01;2.32E-01
+SSP5;NEN;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.62E-01;2.57E-01;2.57E-01;2.57E-01;2.72E-01;2.72E-01
+SSP5;NES;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.76E-01;3.20E-01;3.31E-01;3.41E-01;3.61E-01;3.61E-01
+SSP5;OAS;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.70E-03;1.56E-03;1.95E-03;2.34E-03;3.31E-03;3.31E-03
+SSP5;REF;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.46E-01;2.32E-01;2.32E-01;2.32E-01;2.25E-01;2.25E-01
+SSP5;SSA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP5;UKI;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.40E-01;3.00E-01;2.85E-01;2.70E-01;2.86E-01;2.86E-01
+SSP5;USA;;Lower Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.78E-01;2.10E-01;2.10E-01;2.10E-01;2.23E-01;2.23E-01
 SDP;CAZ;;Large Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.26E-01;3.26E-01;3.26E-01;3.26E-01;3.26E-01;3.26E-01
 SDP;LAM;;Large Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.28E-02;1.97E-02;1.67E-02;1.37E-02;1.46E-02;1.46E-02
 SDP;OAS;;Large Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.02E-01;3.02E-01;3.02E-01;3.02E-01;3.02E-01;3.02E-01
@@ -7025,134 +7025,134 @@ SSP5;REF;;Large Car and SUV;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road
 SSP5;SSA;;Large Car and SUV;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.02E-03;5.44E-03;5.44E-03;5.44E-03;5.14E-03;5.14E-03
 SSP5;UKI;;Large Car and SUV;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
 SSP5;USA;;Large Car and SUV;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;CAZ;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;DEU;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.54E-01;2.22E-01;1.88E-01;1.88E-01;1.88E-01
-SDP;ECE;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;7.83E-01;6.58E-01;5.34E-01;5.69E-01;5.69E-01
-SDP;ECS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;4.91E-01;4.09E-01;3.28E-01;3.60E-01;3.60E-01
-SDP;ENC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.81E-01;1.65E-01;1.84E-01;1.84E-01
-SDP;ESC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;1.05E-01;9.10E-02;7.74E-02;7.74E-02;7.74E-02
-SDP;ESW;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.59E-01;2.16E-01;1.72E-01;1.72E-01;1.72E-01
-SDP;EWN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.01E-01;1.74E-01;1.74E-01;1.74E-01
-SDP;FRA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;2.26E-01;1.88E-01;1.51E-01;1.51E-01;1.51E-01
-SDP;LAM;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;2.87E-02;2.43E-02;1.99E-02;2.13E-02;2.13E-02
-SDP;NEN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;2.85E-01;2.38E-01;2.38E-01;2.38E-01
-SDP;NES;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.04E-01;1.66E-01;1.28E-01;1.28E-01;1.28E-01
-SDP;OAS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
-SDP;REF;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.66E-01;1.47E-01;1.61E-01;1.61E-01
-SDP;UKI;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.30E-01;2.00E-01;1.70E-01;1.70E-01;1.70E-01
-SDP;USA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.52E-01;3.30E-01;3.30E-01;3.30E-01
-SDP_EI;CAZ;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_EI;DEU;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01
-SDP_EI;ECE;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_EI;ECS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01
-SDP_EI;ENC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01
-SDP_EI;ESC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.09E-01;2.21E-01;2.32E-01;2.32E-01;2.32E-01
-SDP_EI;ESW;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01
-SDP_EI;EWN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01
-SDP_EI;FRA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01
-SDP_EI;LAM;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;5.75E-02;5.86E-02;5.98E-02;6.38E-02;6.38E-02
-SDP_EI;NEN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01
-SDP_EI;NES;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01
-SDP_EI;OAS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
-SDP_EI;REF;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01
-SDP_EI;UKI;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01
-SDP_EI;USA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01
-SDP_MC;CAZ;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;DEU;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;1.70E-01;1.79E-01;1.88E-01;1.88E-01;1.88E-01
-SDP_MC;ECE;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;5.22E-01;5.28E-01;5.34E-01;5.69E-01;5.69E-01
-SDP_MC;ECS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;3.28E-01;3.28E-01;3.28E-01;3.60E-01;3.60E-01
-SDP_MC;ENC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.65E-01;1.65E-01;1.65E-01;1.84E-01;1.84E-01
-SDP_MC;ESC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;6.97E-02;7.36E-02;7.74E-02;7.74E-02;7.74E-02
-SDP_MC;ESW;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;1.72E-01;1.72E-01;1.72E-01;1.72E-01;1.72E-01
-SDP_MC;EWN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;1.56E-01;1.65E-01;1.74E-01;1.74E-01;1.74E-01
-SDP_MC;FRA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;1.51E-01;1.51E-01;1.51E-01;1.51E-01;1.51E-01
-SDP_MC;LAM;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;1.92E-02;1.96E-02;1.99E-02;2.13E-02;2.13E-02
-SDP_MC;NEN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;2.38E-01;2.38E-01;2.38E-01;2.38E-01;2.38E-01
-SDP_MC;NES;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;1.36E-01;1.32E-01;1.28E-01;1.28E-01;1.28E-01
-SDP_MC;OAS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
-SDP_MC;REF;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.47E-01;1.47E-01;1.47E-01;1.61E-01;1.61E-01
-SDP_MC;UKI;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;1.53E-01;1.62E-01;1.70E-01;1.70E-01;1.70E-01
-SDP_MC;USA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.30E-01;3.30E-01;3.30E-01;3.30E-01;3.30E-01
-SDP_RC;CAZ;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;DEU;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;1.70E-01;1.79E-01;1.88E-01;1.88E-01;1.88E-01
-SDP_RC;ECE;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;5.22E-01;5.28E-01;5.34E-01;5.69E-01;5.69E-01
-SDP_RC;ECS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;3.28E-01;3.28E-01;3.28E-01;3.60E-01;3.60E-01
-SDP_RC;ENC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.65E-01;1.65E-01;1.65E-01;1.84E-01;1.84E-01
-SDP_RC;ESC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;6.97E-02;7.36E-02;7.74E-02;7.74E-02;7.74E-02
-SDP_RC;ESW;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;1.72E-01;1.72E-01;1.72E-01;1.72E-01;1.72E-01
-SDP_RC;EWN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;1.56E-01;1.65E-01;1.74E-01;1.74E-01;1.74E-01
-SDP_RC;FRA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;1.51E-01;1.51E-01;1.51E-01;1.51E-01;1.51E-01
-SDP_RC;LAM;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;1.92E-02;1.96E-02;1.99E-02;2.13E-02;2.13E-02
-SDP_RC;NEN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;2.38E-01;2.38E-01;2.38E-01;2.38E-01;2.38E-01
-SDP_RC;NES;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;1.36E-01;1.32E-01;1.28E-01;1.28E-01;1.28E-01
-SDP_RC;OAS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
-SDP_RC;REF;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.47E-01;1.47E-01;1.47E-01;1.61E-01;1.61E-01
-SDP_RC;UKI;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;1.53E-01;1.62E-01;1.70E-01;1.70E-01;1.70E-01
-SDP_RC;USA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.30E-01;3.30E-01;3.30E-01;3.30E-01;3.30E-01
-SSP1;CAZ;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP1;DEU;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;1.88E-01;1.88E-01
-SSP1;ECE;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;9.00E-01;8.01E-01;5.69E-01;5.69E-01
-SSP1;ECS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;7.26E-01;4.91E-01;3.60E-01;3.60E-01
-SSP1;ENC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.84E-01;1.84E-01
-SSP1;ESC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.09E-01;1.63E-01;1.16E-01;7.74E-02;7.74E-02
-SSP1;ESW;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.78E-01;2.59E-01;1.72E-01;1.72E-01
-SSP1;EWN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;1.74E-01;1.74E-01
-SSP1;FRA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;2.95E-01;2.26E-01;1.51E-01;1.51E-01
-SSP1;LAM;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;5.75E-02;4.37E-02;2.99E-02;2.13E-02;2.13E-02
-SSP1;NEN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;2.38E-01;2.38E-01
-SSP1;NES;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.13E-01;1.91E-01;1.28E-01;1.28E-01
-SSP1;OAS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
-SSP1;REF;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.61E-01;1.61E-01
-SSP1;UKI;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.59E-01;2.56E-01;1.70E-01;1.70E-01
-SSP1;USA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.30E-01;3.30E-01
-SSP2;CAZ;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP2;DEU;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01
-SSP2;ECE;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP2;ECS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01
-SSP2;ENC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01
-SSP2;ESC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.09E-01;2.21E-01;2.32E-01;2.32E-01;2.32E-01
-SSP2;ESW;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01
-SSP2;EWN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01
-SSP2;FRA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01
-SSP2;LAM;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;5.75E-02;5.86E-02;5.98E-02;6.38E-02;6.38E-02
-SSP2;NEN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01
-SSP2;NES;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01
-SSP2;OAS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
-SSP2;REF;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01
-SSP2;UKI;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01
-SSP2;USA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01
-SSP3;CAZ;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP3;DEU;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01
-SSP3;ECE;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP3;ECS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01
-SSP3;ENC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01
-SSP3;ESC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.09E-01;2.21E-01;2.32E-01;2.32E-01;2.32E-01
-SSP3;ESW;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01
-SSP3;EWN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01
-SSP3;FRA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01
-SSP3;LAM;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;5.75E-02;5.86E-02;5.98E-02;6.38E-02;6.38E-02
-SSP3;NEN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01
-SSP3;NES;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01
-SSP3;OAS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
-SSP3;REF;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01
-SSP3;UKI;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01
-SSP3;USA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01
-SSP5;CAZ;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP5;DEU;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01
-SSP5;ECE;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP5;ECS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01
-SSP5;ENC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01
-SSP5;ESC;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.67E-01;2.67E-01;2.67E-01;2.67E-01;2.67E-01
-SSP5;ESW;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01
-SSP5;EWN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01
-SSP5;FRA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01
-SSP5;LAM;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;1.03E-01;1.06E-01;1.08E-01;1.08E-01;1.08E-01
-SSP5;NEN;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01
-SSP5;NES;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01
-SSP5;OAS;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
-SSP5;REF;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01
-SSP5;UKI;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01
-SSP5;USA;;Midsize Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01
+SDP;CAZ;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;DEU;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.54E-01;2.22E-01;1.88E-01;1.88E-01;1.88E-01
+SDP;ECE;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;7.83E-01;6.58E-01;5.34E-01;5.69E-01;5.69E-01
+SDP;ECS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;4.91E-01;4.09E-01;3.28E-01;3.60E-01;3.60E-01
+SDP;ENC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.81E-01;1.65E-01;1.84E-01;1.84E-01
+SDP;ESC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;1.05E-01;9.10E-02;7.74E-02;7.74E-02;7.74E-02
+SDP;ESW;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.59E-01;2.16E-01;1.72E-01;1.72E-01;1.72E-01
+SDP;EWN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.01E-01;1.74E-01;1.74E-01;1.74E-01
+SDP;FRA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;2.26E-01;1.88E-01;1.51E-01;1.51E-01;1.51E-01
+SDP;LAM;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;2.87E-02;2.43E-02;1.99E-02;2.13E-02;2.13E-02
+SDP;NEN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;2.85E-01;2.38E-01;2.38E-01;2.38E-01
+SDP;NES;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.04E-01;1.66E-01;1.28E-01;1.28E-01;1.28E-01
+SDP;OAS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
+SDP;REF;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.66E-01;1.47E-01;1.61E-01;1.61E-01
+SDP;UKI;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.30E-01;2.00E-01;1.70E-01;1.70E-01;1.70E-01
+SDP;USA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.52E-01;3.30E-01;3.30E-01;3.30E-01
+SDP_EI;CAZ;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_EI;DEU;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01
+SDP_EI;ECE;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_EI;ECS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01
+SDP_EI;ENC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01
+SDP_EI;ESC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.09E-01;2.21E-01;2.32E-01;2.32E-01;2.32E-01
+SDP_EI;ESW;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01
+SDP_EI;EWN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01
+SDP_EI;FRA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01
+SDP_EI;LAM;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;5.75E-02;5.86E-02;5.98E-02;6.38E-02;6.38E-02
+SDP_EI;NEN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01
+SDP_EI;NES;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01
+SDP_EI;OAS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
+SDP_EI;REF;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01
+SDP_EI;UKI;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01
+SDP_EI;USA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01
+SDP_MC;CAZ;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;DEU;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;1.70E-01;1.79E-01;1.88E-01;1.88E-01;1.88E-01
+SDP_MC;ECE;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;5.22E-01;5.28E-01;5.34E-01;5.69E-01;5.69E-01
+SDP_MC;ECS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;3.28E-01;3.28E-01;3.28E-01;3.60E-01;3.60E-01
+SDP_MC;ENC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.65E-01;1.65E-01;1.65E-01;1.84E-01;1.84E-01
+SDP_MC;ESC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;6.97E-02;7.36E-02;7.74E-02;7.74E-02;7.74E-02
+SDP_MC;ESW;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;1.72E-01;1.72E-01;1.72E-01;1.72E-01;1.72E-01
+SDP_MC;EWN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;1.56E-01;1.65E-01;1.74E-01;1.74E-01;1.74E-01
+SDP_MC;FRA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;1.51E-01;1.51E-01;1.51E-01;1.51E-01;1.51E-01
+SDP_MC;LAM;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;1.92E-02;1.96E-02;1.99E-02;2.13E-02;2.13E-02
+SDP_MC;NEN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;2.38E-01;2.38E-01;2.38E-01;2.38E-01;2.38E-01
+SDP_MC;NES;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;1.36E-01;1.32E-01;1.28E-01;1.28E-01;1.28E-01
+SDP_MC;OAS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
+SDP_MC;REF;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.47E-01;1.47E-01;1.47E-01;1.61E-01;1.61E-01
+SDP_MC;UKI;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;1.53E-01;1.62E-01;1.70E-01;1.70E-01;1.70E-01
+SDP_MC;USA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.30E-01;3.30E-01;3.30E-01;3.30E-01;3.30E-01
+SDP_RC;CAZ;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;DEU;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;1.70E-01;1.79E-01;1.88E-01;1.88E-01;1.88E-01
+SDP_RC;ECE;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;5.22E-01;5.28E-01;5.34E-01;5.69E-01;5.69E-01
+SDP_RC;ECS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;3.28E-01;3.28E-01;3.28E-01;3.60E-01;3.60E-01
+SDP_RC;ENC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.65E-01;1.65E-01;1.65E-01;1.84E-01;1.84E-01
+SDP_RC;ESC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;6.97E-02;7.36E-02;7.74E-02;7.74E-02;7.74E-02
+SDP_RC;ESW;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;1.72E-01;1.72E-01;1.72E-01;1.72E-01;1.72E-01
+SDP_RC;EWN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;1.56E-01;1.65E-01;1.74E-01;1.74E-01;1.74E-01
+SDP_RC;FRA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;1.51E-01;1.51E-01;1.51E-01;1.51E-01;1.51E-01
+SDP_RC;LAM;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;1.92E-02;1.96E-02;1.99E-02;2.13E-02;2.13E-02
+SDP_RC;NEN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;2.38E-01;2.38E-01;2.38E-01;2.38E-01;2.38E-01
+SDP_RC;NES;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;1.36E-01;1.32E-01;1.28E-01;1.28E-01;1.28E-01
+SDP_RC;OAS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
+SDP_RC;REF;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.47E-01;1.47E-01;1.47E-01;1.61E-01;1.61E-01
+SDP_RC;UKI;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;1.53E-01;1.62E-01;1.70E-01;1.70E-01;1.70E-01
+SDP_RC;USA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.30E-01;3.30E-01;3.30E-01;3.30E-01;3.30E-01
+SSP1;CAZ;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP1;DEU;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;1.88E-01;1.88E-01
+SSP1;ECE;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;9.00E-01;8.01E-01;5.69E-01;5.69E-01
+SSP1;ECS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;7.26E-01;4.91E-01;3.60E-01;3.60E-01
+SSP1;ENC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.84E-01;1.84E-01
+SSP1;ESC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.09E-01;1.63E-01;1.16E-01;7.74E-02;7.74E-02
+SSP1;ESW;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.78E-01;2.59E-01;1.72E-01;1.72E-01
+SSP1;EWN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;1.74E-01;1.74E-01
+SSP1;FRA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;2.95E-01;2.26E-01;1.51E-01;1.51E-01
+SSP1;LAM;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;5.75E-02;4.37E-02;2.99E-02;2.13E-02;2.13E-02
+SSP1;NEN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;2.38E-01;2.38E-01
+SSP1;NES;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.13E-01;1.91E-01;1.28E-01;1.28E-01
+SSP1;OAS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
+SSP1;REF;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.61E-01;1.61E-01
+SSP1;UKI;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.59E-01;2.56E-01;1.70E-01;1.70E-01
+SSP1;USA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.30E-01;3.30E-01
+SSP2;CAZ;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP2;DEU;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01
+SSP2;ECE;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP2;ECS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01
+SSP2;ENC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01
+SSP2;ESC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.09E-01;2.21E-01;2.32E-01;2.32E-01;2.32E-01
+SSP2;ESW;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01
+SSP2;EWN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01
+SSP2;FRA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01
+SSP2;LAM;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;5.75E-02;5.86E-02;5.98E-02;6.38E-02;6.38E-02
+SSP2;NEN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01
+SSP2;NES;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01
+SSP2;OAS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
+SSP2;REF;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01
+SSP2;UKI;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01
+SSP2;USA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01
+SSP3;CAZ;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP3;DEU;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01
+SSP3;ECE;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP3;ECS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01
+SSP3;ENC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01
+SSP3;ESC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.09E-01;2.21E-01;2.32E-01;2.32E-01;2.32E-01
+SSP3;ESW;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01
+SSP3;EWN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01
+SSP3;FRA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01
+SSP3;LAM;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;5.75E-02;5.86E-02;5.98E-02;6.38E-02;6.38E-02
+SSP3;NEN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01
+SSP3;NES;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01
+SSP3;OAS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
+SSP3;REF;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01
+SSP3;UKI;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01
+SSP3;USA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01
+SSP5;CAZ;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP5;DEU;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01;2.72E-01
+SSP5;ECE;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP5;ECS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01;9.61E-01
+SSP5;ENC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01;1.96E-01
+SSP5;ESC;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.32E-01;2.67E-01;2.67E-01;2.67E-01;2.67E-01;2.67E-01
+SSP5;ESW;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01;2.96E-01
+SSP5;EWN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01;2.28E-01
+SSP5;FRA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01;3.63E-01
+SSP5;LAM;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.79E-02;1.03E-01;1.06E-01;1.08E-01;1.08E-01;1.08E-01
+SSP5;NEN;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01;3.31E-01
+SSP5;NES;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01;2.35E-01
+SSP5;OAS;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04;2.50E-04
+SSP5;REF;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01;1.84E-01
+SSP5;UKI;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01;2.62E-01
+SSP5;USA;;Upper Medium Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01;3.74E-01
 SDP;CAZ;;Mini Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.88E-09;1.98E-08;2.47E-08;2.96E-08;2.96E-08;2.96E-08
 SDP;CHA;;Mini Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.78E-02;2.22E-02;2.22E-02;2.22E-02;2.22E-02;2.22E-02
 SDP;ENC;;Mini Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.62E-07;5.24E-07;5.93E-07;6.62E-07;6.62E-07;6.62E-07
@@ -7737,166 +7737,166 @@ SSP5;OAS;;Motorcycle (50-250cc);trn_pass_road_LDV_2W;trn_pass_road_LDV;trn_pass_
 SSP5;REF;;Motorcycle (50-250cc);trn_pass_road_LDV_2W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
 SSP5;SSA;;Motorcycle (50-250cc);trn_pass_road_LDV_2W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
 SSP5;UKI;;Motorcycle (50-250cc);trn_pass_road_LDV_2W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.80E-03;3.80E-03;3.80E-03;3.80E-03;3.80E-03;3.80E-03
-SDP;CAZ;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;1.35E-04;1.68E-04;2.02E-04;2.02E-04;2.02E-04
-SDP;CHA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;1.08E-01;1.08E-01;1.08E-01;1.08E-01;1.08E-01
-SDP;DEU;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;ECE;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;ECS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;ENC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;4.36E-01;4.94E-01;5.51E-01;5.52E-01;5.52E-01
-SDP;ESC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;ESW;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01
-SDP;EWN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;9.73E-01;9.86E-01;1.00E+00;1.00E+00;1.00E+00
-SDP;FRA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP;IND;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
-SDP;JPN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;2.57E-01;3.22E-01;3.86E-01;3.86E-01;3.86E-01
-SDP;LAM;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
-SDP;MEA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;3.73E-01;3.83E-01;3.94E-01;3.94E-01;3.94E-01
-SDP;NEN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;6.78E-01;7.05E-01;7.33E-01;7.33E-01;7.33E-01
-SDP;NES;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;1.62E-01;1.62E-01;1.62E-01;1.62E-01;1.62E-01
-SDP;OAS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;7.09E-03;1.15E-02;1.59E-02;2.13E-02;2.13E-02
-SDP;REF;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;4.70E-02;5.17E-02;5.63E-02;5.63E-02;5.63E-02
-SDP;SSA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
-SDP;UKI;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_EI;CAZ;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05
-SDP_EI;CHA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;7.80E-02;7.44E-02;7.09E-02;6.00E-02;6.00E-02
-SDP_EI;DEU;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;5.34E-01;5.07E-01;4.80E-01;4.80E-01;4.80E-01
-SDP_EI;ECE;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;6.39E-01;6.31E-01;6.24E-01;5.85E-01;5.85E-01
-SDP_EI;ECS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;9.78E-01;9.78E-01;9.78E-01;8.89E-01;8.89E-01
-SDP_EI;ENC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;2.18E-01;2.18E-01;2.18E-01;1.96E-01;1.96E-01
-SDP_EI;ESC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_EI;ESW;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01
-SDP_EI;EWN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;4.86E-01;4.62E-01;4.38E-01;4.38E-01;4.38E-01
-SDP_EI;FRA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01
-SDP_EI;IND;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
-SDP_EI;JPN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
-SDP_EI;LAM;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
-SDP_EI;MEA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.86E-01;1.79E-01;1.71E-01;1.55E-01;1.55E-01
-SDP_EI;NEN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01
-SDP_EI;NES;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;9.32E-02;9.64E-02;9.95E-02;9.95E-02;9.95E-02
-SDP_EI;OAS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;3.54E-03;4.43E-03;5.32E-03;7.09E-03;7.09E-03
-SDP_EI;REF;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;2.35E-02;2.35E-02;2.35E-02;2.15E-02;2.15E-02
-SDP_EI;SSA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
-SDP_EI;UKI;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;5.69E-01;5.40E-01;5.12E-01;5.12E-01;5.12E-01
-SDP_MC;CAZ;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;2.02E-04;2.02E-04;2.02E-04;2.02E-04;2.02E-04
-SDP_MC;CHA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;1.08E-01;1.08E-01;1.08E-01;1.08E-01;1.08E-01
-SDP_MC;DEU;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;ECE;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;ECS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;ENC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;5.51E-01;5.51E-01;5.51E-01;5.52E-01;5.52E-01
-SDP_MC;ESC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;ESW;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01
-SDP_MC;EWN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;FRA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_MC;IND;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
-SDP_MC;JPN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;3.86E-01;3.86E-01;3.86E-01;3.86E-01;3.86E-01
-SDP_MC;LAM;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
-SDP_MC;MEA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
-SDP_MC;NEN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;7.33E-01;7.33E-01;7.33E-01;7.33E-01;7.33E-01
-SDP_MC;NES;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;1.62E-01;1.62E-01;1.62E-01;1.62E-01;1.62E-01
-SDP_MC;OAS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;1.06E-02;1.33E-02;1.59E-02;2.13E-02;2.13E-02
-SDP_MC;REF;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;5.63E-02;5.63E-02;5.63E-02;5.63E-02;5.63E-02
-SDP_MC;SSA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
-SDP_MC;UKI;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;CAZ;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;2.02E-04;2.02E-04;2.02E-04;2.02E-04;2.02E-04
-SDP_RC;CHA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;1.08E-01;1.08E-01;1.08E-01;1.08E-01;1.08E-01
-SDP_RC;DEU;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;ECE;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;ECS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;ENC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;5.51E-01;5.51E-01;5.51E-01;5.52E-01;5.52E-01
-SDP_RC;ESC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;ESW;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01
-SDP_RC;EWN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;FRA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SDP_RC;IND;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
-SDP_RC;JPN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;3.86E-01;3.86E-01;3.86E-01;3.86E-01;3.86E-01
-SDP_RC;LAM;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
-SDP_RC;MEA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
-SDP_RC;NEN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;7.33E-01;7.33E-01;7.33E-01;7.33E-01;7.33E-01
-SDP_RC;NES;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;1.62E-01;1.62E-01;1.62E-01;1.62E-01;1.62E-01
-SDP_RC;OAS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;1.06E-02;1.33E-02;1.59E-02;2.13E-02;2.13E-02
-SDP_RC;REF;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;5.63E-02;5.63E-02;5.63E-02;5.63E-02;5.63E-02
-SDP_RC;SSA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
-SDP_RC;UKI;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP1;CAZ;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;6.73E-05;1.01E-04;1.35E-04;2.02E-04;2.02E-04
-SSP1;CHA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;7.80E-02;9.29E-02;1.08E-01;1.08E-01;1.08E-01
-SSP1;DEU;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;5.34E-01;7.47E-01;9.61E-01;1.00E+00;1.00E+00
-SSP1;ECE;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;6.39E-01;8.19E-01;1.00E+00;1.00E+00;1.00E+00
-SSP1;ECS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;9.78E-01;9.89E-01;1.00E+00;1.00E+00;1.00E+00
-SSP1;ENC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;2.18E-01;3.27E-01;4.36E-01;5.52E-01;5.52E-01
-SSP1;ESC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP1;ESW;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;4.45E-01;6.11E-01;7.77E-01;7.77E-01;7.77E-01
-SSP1;EWN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;4.86E-01;6.81E-01;8.75E-01;1.00E+00;1.00E+00
-SSP1;FRA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;8.03E-01;9.01E-01;1.00E+00;1.00E+00;1.00E+00
-SSP1;IND;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
-SSP1;JPN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.93E-01;2.57E-01;3.86E-01;3.86E-01
-SSP1;LAM;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
-SSP1;MEA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.86E-01;2.64E-01;3.42E-01;3.94E-01;3.94E-01
-SSP1;NEN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;3.39E-01;5.08E-01;6.78E-01;7.33E-01;7.33E-01
-SSP1;NES;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;9.32E-02;1.28E-01;1.62E-01;1.62E-01;1.62E-01
-SSP1;OAS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;3.54E-03;7.09E-03;1.06E-02;2.13E-02;2.13E-02
-SSP1;REF;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;2.35E-02;3.53E-02;4.70E-02;5.63E-02;5.63E-02
-SSP1;SSA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
-SSP1;UKI;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;5.69E-01;7.84E-01;1.00E+00;1.00E+00;1.00E+00
-SSP2;CAZ;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05
-SSP2;CHA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;7.80E-02;7.44E-02;7.09E-02;6.00E-02;6.00E-02
-SSP2;DEU;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;5.34E-01;5.07E-01;4.80E-01;4.80E-01;4.80E-01
-SSP2;ECE;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;6.39E-01;6.31E-01;6.24E-01;5.85E-01;5.85E-01
-SSP2;ECS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;9.78E-01;9.78E-01;9.78E-01;8.89E-01;8.89E-01
-SSP2;ENC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;2.18E-01;2.18E-01;2.18E-01;1.96E-01;1.96E-01
-SSP2;ESC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP2;ESW;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01
-SSP2;EWN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;4.86E-01;4.62E-01;4.38E-01;4.38E-01;4.38E-01
-SSP2;FRA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01
-SSP2;IND;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
-SSP2;JPN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
-SSP2;LAM;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
-SSP2;MEA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.86E-01;1.79E-01;1.71E-01;1.55E-01;1.55E-01
-SSP2;NEN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01
-SSP2;NES;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;9.32E-02;9.64E-02;9.95E-02;9.95E-02;9.95E-02
-SSP2;OAS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;3.54E-03;4.43E-03;5.32E-03;7.09E-03;7.09E-03
-SSP2;REF;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;2.35E-02;2.35E-02;2.35E-02;2.15E-02;2.15E-02
-SSP2;SSA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
-SSP2;UKI;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;5.69E-01;5.40E-01;5.12E-01;5.12E-01;5.12E-01
-SSP3;CAZ;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05
-SSP3;CHA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;7.80E-02;7.44E-02;7.09E-02;6.00E-02;6.00E-02
-SSP3;DEU;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;5.34E-01;5.07E-01;4.80E-01;4.80E-01;4.80E-01
-SSP3;ECE;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;6.39E-01;6.31E-01;6.24E-01;5.85E-01;5.85E-01
-SSP3;ECS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;9.78E-01;9.78E-01;9.78E-01;8.89E-01;8.89E-01
-SSP3;ENC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;2.18E-01;2.18E-01;2.18E-01;1.96E-01;1.96E-01
-SSP3;ESC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
-SSP3;ESW;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01
-SSP3;EWN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;4.86E-01;4.62E-01;4.38E-01;4.38E-01;4.38E-01
-SSP3;FRA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01
-SSP3;IND;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
-SSP3;JPN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
-SSP3;LAM;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
-SSP3;MEA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.86E-01;1.79E-01;1.71E-01;1.55E-01;1.55E-01
-SSP3;NEN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01
-SSP3;NES;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;9.32E-02;9.64E-02;9.95E-02;9.95E-02;9.95E-02
-SSP3;OAS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;3.54E-03;4.43E-03;5.32E-03;7.09E-03;7.09E-03
-SSP3;REF;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;2.35E-02;2.35E-02;2.35E-02;2.15E-02;2.15E-02
-SSP3;SSA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
-SSP3;UKI;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;5.69E-01;5.40E-01;5.12E-01;5.12E-01;5.12E-01
-SSP5;CAZ;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;3.74E-05;3.74E-05;3.74E-05;3.96E-05;3.96E-05
-SSP5;CHA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;4.33E-02;4.13E-02;3.94E-02;3.53E-02;3.53E-02
-SSP5;DEU;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;2.96E-01;2.82E-01;2.67E-01;2.82E-01;2.82E-01
-SSP5;ECE;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;3.55E-01;3.51E-01;3.47E-01;3.44E-01;3.44E-01
-SSP5;ECS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;5.43E-01;5.43E-01;5.43E-01;5.23E-01;5.23E-01
-SSP5;ENC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;1.21E-01;1.21E-01;1.21E-01;1.16E-01;1.16E-01
-SSP5;ESC;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;7.09E-01;6.73E-01;6.38E-01;6.75E-01;6.75E-01
-SSP5;ESW;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;2.47E-01;2.47E-01;2.47E-01;2.62E-01;2.62E-01
-SSP5;EWN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;2.70E-01;2.57E-01;2.43E-01;2.58E-01;2.58E-01
-SSP5;FRA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;4.46E-01;4.46E-01;4.46E-01;4.72E-01;4.72E-01
-SSP5;IND;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
-SSP5;JPN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;7.14E-02;7.14E-02;7.14E-02;7.56E-02;7.56E-02
-SSP5;LAM;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
-SSP5;MEA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.04E-01;9.93E-02;9.49E-02;9.14E-02;9.14E-02
-SSP5;NEN;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;1.88E-01;1.88E-01;1.88E-01;1.99E-01;1.99E-01
-SSP5;NES;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;5.18E-02;5.35E-02;5.53E-02;5.85E-02;5.85E-02
-SSP5;OAS;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;1.97E-03;2.46E-03;2.95E-03;4.17E-03;4.17E-03
-SSP5;REF;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;1.31E-02;1.31E-02;1.31E-02;1.26E-02;1.26E-02
-SSP5;SSA;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
-SSP5;UKI;;Subcompact Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;3.16E-01;3.00E-01;2.84E-01;3.01E-01;3.01E-01
+SDP;CAZ;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;1.35E-04;1.68E-04;2.02E-04;2.02E-04;2.02E-04
+SDP;CHA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;1.08E-01;1.08E-01;1.08E-01;1.08E-01;1.08E-01
+SDP;DEU;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;ECE;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;ECS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;ENC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;4.36E-01;4.94E-01;5.51E-01;5.52E-01;5.52E-01
+SDP;ESC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;ESW;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01
+SDP;EWN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;9.73E-01;9.86E-01;1.00E+00;1.00E+00;1.00E+00
+SDP;FRA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP;IND;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
+SDP;JPN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;2.57E-01;3.22E-01;3.86E-01;3.86E-01;3.86E-01
+SDP;LAM;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
+SDP;MEA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;3.73E-01;3.83E-01;3.94E-01;3.94E-01;3.94E-01
+SDP;NEN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;6.78E-01;7.05E-01;7.33E-01;7.33E-01;7.33E-01
+SDP;NES;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;1.62E-01;1.62E-01;1.62E-01;1.62E-01;1.62E-01
+SDP;OAS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;7.09E-03;1.15E-02;1.59E-02;2.13E-02;2.13E-02
+SDP;REF;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;4.70E-02;5.17E-02;5.63E-02;5.63E-02;5.63E-02
+SDP;SSA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
+SDP;UKI;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_EI;CAZ;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05
+SDP_EI;CHA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;7.80E-02;7.44E-02;7.09E-02;6.00E-02;6.00E-02
+SDP_EI;DEU;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;5.34E-01;5.07E-01;4.80E-01;4.80E-01;4.80E-01
+SDP_EI;ECE;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;6.39E-01;6.31E-01;6.24E-01;5.85E-01;5.85E-01
+SDP_EI;ECS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;9.78E-01;9.78E-01;9.78E-01;8.89E-01;8.89E-01
+SDP_EI;ENC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;2.18E-01;2.18E-01;2.18E-01;1.96E-01;1.96E-01
+SDP_EI;ESC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_EI;ESW;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01
+SDP_EI;EWN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;4.86E-01;4.62E-01;4.38E-01;4.38E-01;4.38E-01
+SDP_EI;FRA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01
+SDP_EI;IND;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
+SDP_EI;JPN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
+SDP_EI;LAM;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
+SDP_EI;MEA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.86E-01;1.79E-01;1.71E-01;1.55E-01;1.55E-01
+SDP_EI;NEN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01
+SDP_EI;NES;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;9.32E-02;9.64E-02;9.95E-02;9.95E-02;9.95E-02
+SDP_EI;OAS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;3.54E-03;4.43E-03;5.32E-03;7.09E-03;7.09E-03
+SDP_EI;REF;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;2.35E-02;2.35E-02;2.35E-02;2.15E-02;2.15E-02
+SDP_EI;SSA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
+SDP_EI;UKI;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;5.69E-01;5.40E-01;5.12E-01;5.12E-01;5.12E-01
+SDP_MC;CAZ;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;2.02E-04;2.02E-04;2.02E-04;2.02E-04;2.02E-04
+SDP_MC;CHA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;1.08E-01;1.08E-01;1.08E-01;1.08E-01;1.08E-01
+SDP_MC;DEU;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;ECE;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;ECS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;ENC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;5.51E-01;5.51E-01;5.51E-01;5.52E-01;5.52E-01
+SDP_MC;ESC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;ESW;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01
+SDP_MC;EWN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;FRA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_MC;IND;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
+SDP_MC;JPN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;3.86E-01;3.86E-01;3.86E-01;3.86E-01;3.86E-01
+SDP_MC;LAM;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
+SDP_MC;MEA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
+SDP_MC;NEN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;7.33E-01;7.33E-01;7.33E-01;7.33E-01;7.33E-01
+SDP_MC;NES;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;1.62E-01;1.62E-01;1.62E-01;1.62E-01;1.62E-01
+SDP_MC;OAS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;1.06E-02;1.33E-02;1.59E-02;2.13E-02;2.13E-02
+SDP_MC;REF;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;5.63E-02;5.63E-02;5.63E-02;5.63E-02;5.63E-02
+SDP_MC;SSA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
+SDP_MC;UKI;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;CAZ;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;2.02E-04;2.02E-04;2.02E-04;2.02E-04;2.02E-04
+SDP_RC;CHA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;1.08E-01;1.08E-01;1.08E-01;1.08E-01;1.08E-01
+SDP_RC;DEU;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;ECE;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;ECS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;ENC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;5.51E-01;5.51E-01;5.51E-01;5.52E-01;5.52E-01
+SDP_RC;ESC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;ESW;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01;7.77E-01
+SDP_RC;EWN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;FRA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SDP_RC;IND;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
+SDP_RC;JPN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;3.86E-01;3.86E-01;3.86E-01;3.86E-01;3.86E-01
+SDP_RC;LAM;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
+SDP_RC;MEA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01;3.94E-01
+SDP_RC;NEN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;7.33E-01;7.33E-01;7.33E-01;7.33E-01;7.33E-01
+SDP_RC;NES;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;1.62E-01;1.62E-01;1.62E-01;1.62E-01;1.62E-01
+SDP_RC;OAS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;1.06E-02;1.33E-02;1.59E-02;2.13E-02;2.13E-02
+SDP_RC;REF;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;5.63E-02;5.63E-02;5.63E-02;5.63E-02;5.63E-02
+SDP_RC;SSA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
+SDP_RC;UKI;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP1;CAZ;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;6.73E-05;1.01E-04;1.35E-04;2.02E-04;2.02E-04
+SSP1;CHA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;7.80E-02;9.29E-02;1.08E-01;1.08E-01;1.08E-01
+SSP1;DEU;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;5.34E-01;7.47E-01;9.61E-01;1.00E+00;1.00E+00
+SSP1;ECE;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;6.39E-01;8.19E-01;1.00E+00;1.00E+00;1.00E+00
+SSP1;ECS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;9.78E-01;9.89E-01;1.00E+00;1.00E+00;1.00E+00
+SSP1;ENC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;2.18E-01;3.27E-01;4.36E-01;5.52E-01;5.52E-01
+SSP1;ESC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP1;ESW;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;4.45E-01;6.11E-01;7.77E-01;7.77E-01;7.77E-01
+SSP1;EWN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;4.86E-01;6.81E-01;8.75E-01;1.00E+00;1.00E+00
+SSP1;FRA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;8.03E-01;9.01E-01;1.00E+00;1.00E+00;1.00E+00
+SSP1;IND;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
+SSP1;JPN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.93E-01;2.57E-01;3.86E-01;3.86E-01
+SSP1;LAM;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
+SSP1;MEA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.86E-01;2.64E-01;3.42E-01;3.94E-01;3.94E-01
+SSP1;NEN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;3.39E-01;5.08E-01;6.78E-01;7.33E-01;7.33E-01
+SSP1;NES;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;9.32E-02;1.28E-01;1.62E-01;1.62E-01;1.62E-01
+SSP1;OAS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;3.54E-03;7.09E-03;1.06E-02;2.13E-02;2.13E-02
+SSP1;REF;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;2.35E-02;3.53E-02;4.70E-02;5.63E-02;5.63E-02
+SSP1;SSA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
+SSP1;UKI;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;5.69E-01;7.84E-01;1.00E+00;1.00E+00;1.00E+00
+SSP2;CAZ;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05
+SSP2;CHA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;7.80E-02;7.44E-02;7.09E-02;6.00E-02;6.00E-02
+SSP2;DEU;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;5.34E-01;5.07E-01;4.80E-01;4.80E-01;4.80E-01
+SSP2;ECE;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;6.39E-01;6.31E-01;6.24E-01;5.85E-01;5.85E-01
+SSP2;ECS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;9.78E-01;9.78E-01;9.78E-01;8.89E-01;8.89E-01
+SSP2;ENC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;2.18E-01;2.18E-01;2.18E-01;1.96E-01;1.96E-01
+SSP2;ESC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP2;ESW;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01
+SSP2;EWN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;4.86E-01;4.62E-01;4.38E-01;4.38E-01;4.38E-01
+SSP2;FRA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01
+SSP2;IND;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
+SSP2;JPN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
+SSP2;LAM;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
+SSP2;MEA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.86E-01;1.79E-01;1.71E-01;1.55E-01;1.55E-01
+SSP2;NEN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01
+SSP2;NES;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;9.32E-02;9.64E-02;9.95E-02;9.95E-02;9.95E-02
+SSP2;OAS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;3.54E-03;4.43E-03;5.32E-03;7.09E-03;7.09E-03
+SSP2;REF;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;2.35E-02;2.35E-02;2.35E-02;2.15E-02;2.15E-02
+SSP2;SSA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
+SSP2;UKI;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;5.69E-01;5.40E-01;5.12E-01;5.12E-01;5.12E-01
+SSP3;CAZ;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05;6.73E-05
+SSP3;CHA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;7.80E-02;7.44E-02;7.09E-02;6.00E-02;6.00E-02
+SSP3;DEU;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;5.34E-01;5.07E-01;4.80E-01;4.80E-01;4.80E-01
+SSP3;ECE;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;6.39E-01;6.31E-01;6.24E-01;5.85E-01;5.85E-01
+SSP3;ECS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;9.78E-01;9.78E-01;9.78E-01;8.89E-01;8.89E-01
+SSP3;ENC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;2.18E-01;2.18E-01;2.18E-01;1.96E-01;1.96E-01
+SSP3;ESC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
+SSP3;ESW;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01;4.45E-01
+SSP3;EWN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;4.86E-01;4.62E-01;4.38E-01;4.38E-01;4.38E-01
+SSP3;FRA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01;8.03E-01
+SSP3;IND;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
+SSP3;JPN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01;1.29E-01
+SSP3;LAM;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
+SSP3;MEA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.86E-01;1.79E-01;1.71E-01;1.55E-01;1.55E-01
+SSP3;NEN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01;3.39E-01
+SSP3;NES;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;9.32E-02;9.64E-02;9.95E-02;9.95E-02;9.95E-02
+SSP3;OAS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;3.54E-03;4.43E-03;5.32E-03;7.09E-03;7.09E-03
+SSP3;REF;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;2.35E-02;2.35E-02;2.35E-02;2.15E-02;2.15E-02
+SSP3;SSA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
+SSP3;UKI;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;5.69E-01;5.40E-01;5.12E-01;5.12E-01;5.12E-01
+SSP5;CAZ;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.73E-05;3.74E-05;3.74E-05;3.74E-05;3.96E-05;3.96E-05
+SSP5;CHA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.66E-02;4.33E-02;4.13E-02;3.94E-02;3.53E-02;3.53E-02
+SSP5;DEU;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.34E-01;2.96E-01;2.82E-01;2.67E-01;2.82E-01;2.82E-01
+SSP5;ECE;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.39E-01;3.55E-01;3.51E-01;3.47E-01;3.44E-01;3.44E-01
+SSP5;ECS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.78E-01;5.43E-01;5.43E-01;5.43E-01;5.23E-01;5.23E-01
+SSP5;ENC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.18E-01;1.21E-01;1.21E-01;1.21E-01;1.16E-01;1.16E-01
+SSP5;ESC;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.00E+00;7.09E-01;6.73E-01;6.38E-01;6.75E-01;6.75E-01
+SSP5;ESW;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.45E-01;2.47E-01;2.47E-01;2.47E-01;2.62E-01;2.62E-01
+SSP5;EWN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;4.86E-01;2.70E-01;2.57E-01;2.43E-01;2.58E-01;2.58E-01
+SSP5;FRA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;8.03E-01;4.46E-01;4.46E-01;4.46E-01;4.72E-01;4.72E-01
+SSP5;IND;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01;3.52E-01
+SSP5;JPN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.29E-01;7.14E-02;7.14E-02;7.14E-02;7.56E-02;7.56E-02
+SSP5;LAM;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01;1.21E-01
+SSP5;MEA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.07E-01;1.04E-01;9.93E-02;9.49E-02;9.14E-02;9.14E-02
+SSP5;NEN;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.39E-01;1.88E-01;1.88E-01;1.88E-01;1.99E-01;1.99E-01
+SSP5;NES;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;9.32E-02;5.18E-02;5.35E-02;5.53E-02;5.85E-02;5.85E-02
+SSP5;OAS;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;3.40E-03;1.97E-03;2.46E-03;2.95E-03;4.17E-03;4.17E-03
+SSP5;REF;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;2.51E-02;1.31E-02;1.31E-02;1.31E-02;1.26E-02;1.26E-02
+SSP5;SSA;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01;6.32E-01
+SSP5;UKI;;Small Car;trn_pass_road_LDV_4W;trn_pass_road_LDV;trn_pass_road;trn_pass;VS3;5.69E-01;3.16E-01;3.00E-01;2.84E-01;3.01E-01;3.01E-01
 SDP;CAZ;;Truck (0-3_5t);trn_freight_road_tmp_subsectorL3;trn_freight_road_tmp_subsectorL2;trn_freight_road;trn_freight;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00
 SDP;CHA;;Truck (0-3_5t);trn_freight_road_tmp_subsectorL3;trn_freight_road_tmp_subsectorL2;trn_freight_road;trn_freight;VS3;5.00E-01;7.50E-01;8.75E-01;1.00E+00;1.00E+00;1.00E+00
 SDP;DEU;;Truck (0-3_5t);trn_freight_road_tmp_subsectorL3;trn_freight_road_tmp_subsectorL2;trn_freight_road;trn_freight;VS3;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00;1.00E+00

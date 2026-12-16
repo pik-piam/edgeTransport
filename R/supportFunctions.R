@@ -177,7 +177,7 @@ toolLoadDecisionTree <- function(regionAggregation = "iso") {
 #' @param categories vector of categories to filter
 #' @param decisionTree decision tree that contains the univocalNames associated to the category
 #' @returns list of categories and their associated univocalNames e.g. trn_pass as list entry
-#'          containing a vector c("Compact Car", "HSR", ..)
+#'          containing a vector c("Lower Medium Car", "HSR", ..)
 #' @import data.table
 #' @export
 
