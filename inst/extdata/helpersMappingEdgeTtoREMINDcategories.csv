@@ -22,10 +22,10 @@ Small Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
 Small Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
 Small Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
 Small Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
-Large Car and SUV;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
-Large Car and SUV;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
-Large Car and SUV;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
-Large Car and SUV;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
+Light Truck and SUV;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
+Light Truck and SUV;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
+Light Truck and SUV;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
+Light Truck and SUV;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
 Large Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
 Large Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
 Large Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
@@ -34,10 +34,6 @@ Upper Medium Car;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
 Upper Medium Car;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
 Upper Medium Car;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
 Upper Medium Car;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
-Van;BEV;feelt;te_eselt_pass_sm;entrp_pass_sm
-Van;FCEV;feh2t;te_esh2t_pass_sm;entrp_pass_sm
-Van;Liquids;fepet;te_espet_pass_sm;entrp_pass_sm
-Van;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
 Bus;Liquids;fedie;te_esdie_pass_sm;entrp_pass_sm
 Bus;Gases;fegat;te_esgat_pass_sm;entrp_pass_sm
 HSR;Electric;feelt;te_eselt_pass_sm;entrp_pass_sm

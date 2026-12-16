@@ -11,11 +11,9 @@ vehicleType	subsectorL3	subsectorL2	subsectorL1	sector	level	lambda
 	trn_freight_road_tmp_subsectorL3	trn_freight_road_tmp_subsectorL2	trn_freight_road	trn_freight	VS3	-1
 Lower Medium Car	trn_pass_road_LDV_4W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
 Large Car	trn_pass_road_LDV_4W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
-Large Car and SUV	trn_pass_road_LDV_4W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
 Light Truck and SUV	trn_pass_road_LDV_4W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
 Upper Medium Car	trn_pass_road_LDV_4W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
 Mini Car	trn_pass_road_LDV_4W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
-Van	trn_pass_road_LDV_4W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
 Small Car	trn_pass_road_LDV_4W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
 Moped	trn_pass_road_LDV_2W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
 Motorcycle (50-250cc)	trn_pass_road_LDV_2W	trn_pass_road_LDV	trn_pass_road	trn_pass	FV	-4
