@@ -40,7 +40,7 @@ toolCalculateInitialIncoCost <- function(combinedCost, incoCostStartVal, annuity
   # and sationsAvailability for BEV and Hybrid electric
   # Q: This procedure is not really straight forward - maybe we get to a more systemic approach?
   EUreg <- unique(helpers$regionmappingISOto21to12[regionCode12 == "EUR"])$regionCode21
-  reference <- combinedCost[! variable == "Fuel price" & period == 2020]
+  reference <- combinedCost[! variable == "Fuel costs" & period == 2020]
   reference <- reference[, .(value = sum(value)), by = c("region", "univocalName", "technology", "period")]
   reference <- reference[, .(average = mean(value)), by = c("region", "technology")]
 

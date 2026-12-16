@@ -64,11 +64,18 @@ toolApplyScenSpecEnInt <- function(enInt, scenParEnergyIntensity, allEqYear, hel
     stop("Error in application of allEqYear. Please check toolApplyScenSpecEnInt()")
     }
 
+  # The cumulated efficiency factors must keep non-zero factors >0
+  if (nrow(enIntNew[period >= startFade & period <= endFade & factor == 0 & value != 0]) > 0) {
+    stop("Application of scenParEnergyIntensity introduces energy intensities of zero. Please check toolApplyScenSpecEnInt()")
+  }
+
   enIntNew[period >= startFade & period <= endFade, value := value * factor,
            by = c("region", "univocalName", "technology")][, c("factor", "startYear", "startFade", "endYear", "endFade", "annualImprovementRate", "annualFactor", "startYearCat") := NULL]
   # Remove yearly resolution for vehicle types that do not feature fleet tracking and extrapolate the timeSteps after the fadeout year to be constant
   enIntNew <- toolApplyMixedTimeRes(enIntNew, helpers)
-  enIntNew <- enIntNew[period > 2020]
+  # toolApplyMixedTimeRes also extrapolates backwards in time. Remove these values again, so that the
+  # scenario specific adjustments are not applied in years <= allEqYear
+  enIntNew <- enIntNew[period > allEqYear]
 
   # Merge with unaffected enInt data
   cols <- intersect(names(enInt), names(enIntNew))

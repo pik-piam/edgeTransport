@@ -171,7 +171,7 @@ toolDiscreteChoice <- function(input, lambdasDiscreteChoice, updatedEndoCosts, h
   S1Sshares[grepl(".*tmp.*", subsectorL1), lambda := -15]
   S1Sshares[grepl(".*tmp.*", subsectorL1), pref := 1]
   S1Sshares[grepl(".*tmp.*", subsectorL1), c("technology", "vehicleType", "subsectorL3", "subsectorL2") := ""]
-  if (anyNA(S2S1shares)) stop("S1S preferences are missing in toolDiscreteChoice()")
+  if (anyNA(S1Sshares)) stop("S1S preferences are missing in toolDiscreteChoice()")
 
   S1Sshares <- S1Sshares[, .(totPrice = sum(value)), by = setdiff(names(S1Sshares), c("variable", "type", "value"))]
   S1Sshares[, share := calculateSharesDiscreteChoice(totPrice, lambda, pref),
