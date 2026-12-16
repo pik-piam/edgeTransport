@@ -24,21 +24,23 @@ edgeTransport and accompanying packages use versioning reflecting MAJOR.MINOR.PA
   unchanged, content widened). GCAM Multipurpose Vehicle maps only to Light Truck and SUV (was counted twice). Reported
   variables change accordingly, e.g. `ES|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV`; the reporting
   aggregates Small, Medium and Large are unchanged in content (`edgeTransport`, `mrtransport`, `reporttransport`)
-- **LDV 4W class presence** per country in `mapCountrySpecificVehicleTypes.csv` regenerated from the sources: UCD class
-  set of the UCD region with GCAM data in the country, TRACCS segments in TRACCS countries, GCAM demand of absent
-  classes assigned to the nearest present class, classes below 2.5 % of the regional LDV 4W demand in 2010 removed from
-  the non-TRACCS countries (proposal rule `mrtransport::toolVehicleClassPresence`; the csv stays the declared
-  country-specific decision tree and the reference of the input data checks). Removes artefact classes (Mini Car and
-  Van in European countries without TRACCS data, Van in LAM, OAS, SSA, Upper Medium Car in OAS, Mini Car in REF)
-  (`edgeTransport`, `mrtransport`)
+- **LDV 4W class presence** per country in `mapCountrySpecificVehicleTypes.csv` regenerated from the sources: the
+  classes of a country are derived from its input sources (TRACCS segments, UCD classes), mapped to the EDGE-T classes
+  and checked against the GCAM 2010 demand; a class below 2.5 % of the regional LDV 4W demand is removed (rule
+  documented in the help page of `mrtransport::toolLDV4WclassPresence`, checked in `calcEdgeTransportSAinputs`; the
+  csv stays the declared country-specific decision tree and the reference of the input data checks). Removes artefact
+  classes (Mini Car and Van in European countries without TRACCS data, Van in LAM, OAS, SSA, Upper Medium Car in OAS,
+  Mini Car in REF) (`edgeTransport`, `mrtransport`)
 - **Missing LDV 4W class parameters** (CAPEX, non-fuel OPEX) are filled with the values of the nearest class
   (`mrtransport::toolFillLDV4WclassGaps`) (`mrtransport`)
 - **Baseline preference trends** (2020 to 2150, levels VS3 to S1S) re-anchored on the 2010 calibration with the new
   class structure: new value = new calibrated 2010 preference times the trend (file value / old calibrated 2010 value);
-  for the LDV 4W classes the demand-weighted trend of the old classes forming the new class. LDV 4W classes whose 2020
-  file value is below 10 % of the calibrated 2010 preference (relative to the other classes of the region) keep the
-  calibrated 2010 preference times the median file to calibration ratio of the region, constant 2020 to 2150 (Light
-  Truck and SUV in SSA and OAS) (`edgeTransport`)
+  for the LDV 4W classes the demand-weighted trend of the old classes forming the new class. For Light Truck and SUV
+  in SSA and OAS the old file rows still described the class without the Multipurpose Vehicle demand: their 2020 value
+  was below 10 % of the calibrated 2010 preference relative to the other classes of the region, so the class would have
+  vanished between 2010 and 2020. These rows were set to the calibrated 2010 preference times the median file to
+  calibration ratio of the region. As before, the value is constant from 2020 to 2150; the old rows of these classes
+  and all other car classes of SSA carried no trend either (`edgeTransport`)
 
 ### added
 
